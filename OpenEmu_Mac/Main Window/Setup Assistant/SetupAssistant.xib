@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="23727" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="23727"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="SetupAssistant" customModule="OpenEmu_Mac" customModuleProvider="target">
+            <connections>
+                <outlet property="coreListDownloadProgress" destination="PYz-0w-a5g" id="zhh-E8-B9V"/>
+                <outlet property="view" destination="Hz6-mo-xeY" id="0bl-1N-x8E"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <customView id="Hz6-mo-xeY">
+            <rect key="frame" x="0.0" y="0.0" width="380" height="272"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+            <subviews>
+                <customView translatesAutoresizingMaskIntoConstraints="NO" id="6de-SD-KaA">
+                    <rect key="frame" x="273" y="0.0" width="107" height="56"/>
+                    <subviews>
+                        <progressIndicator maxValue="100" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="PYz-0w-a5g">
+                            <rect key="frame" x="71" y="20" width="16" height="16"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="16" id="YE2-1O-axP"/>
+                                <constraint firstAttribute="width" constant="16" id="xtK-UT-fY1"/>
+                            </constraints>
+                        </progressIndicator>
+                        <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="100" translatesAutoresizingMaskIntoConstraints="NO" id="rZ6-vs-1pU">
+                            <rect key="frame" x="-2" y="20" width="67" height="16"/>
+                            <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" alignment="left" title="下载数据..." id="ZoT-QK-pCm">
+                                <font key="font" usesAppearanceFont="YES"/>
+                                <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                            </textFieldCell>
+                        </textField>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="56" id="DsW-1a-5Rd"/>
+                        <constraint firstAttribute="bottom" secondItem="PYz-0w-a5g" secondAttribute="bottom" constant="20" id="Hb4-PI-73L"/>
+                        <constraint firstItem="rZ6-vs-1pU" firstAttribute="centerY" secondItem="PYz-0w-a5g" secondAttribute="centerY" id="Ujd-6V-Thq"/>
+                        <constraint firstItem="PYz-0w-a5g" firstAttribute="leading" secondItem="rZ6-vs-1pU" secondAttribute="trailing" constant="8" id="VoA-vV-KBL"/>
+                        <constraint firstItem="rZ6-vs-1pU" firstAttribute="leading" secondItem="6de-SD-KaA" secondAttribute="leading" id="ZiP-Ww-UDS"/>
+                        <constraint firstItem="rZ6-vs-1pU" firstAttribute="centerY" secondItem="6de-SD-KaA" secondAttribute="centerY" id="iqM-OW-r99"/>
+                        <constraint firstAttribute="trailing" secondItem="PYz-0w-a5g" secondAttribute="trailing" constant="20" id="m0L-Rd-gGm"/>
+                    </constraints>
+                </customView>
+            </subviews>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="6de-SD-KaA" secondAttribute="trailing" id="3mM-Sc-7oC"/>
+                <constraint firstAttribute="bottom" secondItem="6de-SD-KaA" secondAttribute="bottom" id="YMe-E1-aHw"/>
+            </constraints>
+            <point key="canvasLocation" x="135" y="175"/>
+        </customView>
+    </objects>
+</document>
